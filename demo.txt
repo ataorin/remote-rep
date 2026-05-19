@@ -3,3 +3,4 @@ this is my file
 =======
 hello good afternoon evryone
 >>>>>>> b1
+hello

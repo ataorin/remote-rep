@@ -1,2 +1,5 @@
 hello good morning everyone
 this is my file
+=======
+hello good afternoon evryone
+>>>>>>> b1
